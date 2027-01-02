@@ -1,0 +1,74 @@
+# ==============================================================================
+# Project-Specific & Root Directory
+# ==============================================================================
+tree.txt
+a.txt
+*.phar
+
+# Ignore nested .git folder if you are initializing a new repo at the root
+# (Warning: remove this if you intend to use git submodules)
+**/.git/
+
+# ==============================================================================
+# Laravel Backend (parking project_backend/centralized-parking)
+# ==============================================================================
+# Dependencies
+**/vendor/
+**/node_modules/
+
+# Environment & Local Configuration
+**/.env
+**/.env.backup
+**/.env.production
+**/.env.*
+!**/.env.example
+
+# SQLite Database
+**/database/*.sqlite
+**/database/*.sqlite-journal
+**/database/*.sqlite-shm
+**/database/*.sqlite-wal
+
+# Laravel Storage & Caches
+**/storage/framework/cache/data/*
+**/storage/framework/sessions/*
+**/storage/framework/testing/*
+**/storage/framework/views/*
+**/storage/logs/*
+**/storage/app/private/*
+**/storage/app/public/*
+**/bootstrap/cache/*.php
+
+# Keep storage directory structure (.gitignore files inside them)
+!**/storage/**/.gitignore
+!**/bootstrap/cache/.gitignore
+
+# Compiled Assets / Vite / Public Build
+**/public/build/
+**/public/hot
+**/public/storage
+
+# Testing & Code Quality
+**/.phpunit.result.cache
+**/.phpunit.cache/
+**/.phpactor.json
+**/coverage/
+
+# ==============================================================================
+# API / Tooling & Miscellaneous
+# ==============================================================================
+# Postman local files (optional: remove these lines if you want to share them)
+**/.postman/
+**/postman/
+
+# ==============================================================================
+# IDEs, Editors & OS Files
+# ==============================================================================
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
